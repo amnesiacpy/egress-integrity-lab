@@ -11,7 +11,7 @@
 | Evidence exclusivity | `[PASS]` | CLI uses exclusive file creation; code review |
 | VPN/DNS changes | `[NOT RUN]` | Tool is observe-only by design; no such code path exists |
 | WebRTC/browser tests | `[NOT RUN]` | Explicitly outside scope |
-| CI | `[PENDING]` | GitHub Actions Ubuntu Python 3.10/3.12 workflow added |
+| CI | `[PASS]` | GitHub Actions `egress-ci` passed Python 3.10 and 3.12 on commit `07dac86` |
 
 The live probe failure in the build sandbox is not a defect: the tool must not
 convert unreachable tests into “no leak.” The endpoint may be blocked by
