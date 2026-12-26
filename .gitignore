@@ -1,0 +1,11 @@
+evidence/
+*.jsonl
+*.log
+.env
+.env.*
+private-policy.json
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.test-tmp/
